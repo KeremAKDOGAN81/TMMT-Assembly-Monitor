@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Database (seeded on first backend start)
+*.db
+tmmt.db
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.sw?
+.vs/
+.cursor/
+
+# Build artifacts
+build/
